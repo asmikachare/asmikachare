@@ -1,6 +1,6 @@
 # asmi kachare
 
-### currently: 🟢 building things, hunting jobs, mildly addicted to matcha
+### currently: 🟢 building things, hunting jobs, mildly addicted to coffee
 
 ---
 
